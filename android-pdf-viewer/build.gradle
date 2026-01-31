@@ -30,7 +30,6 @@ android {
 
     defaultConfig {
         minSdkVersion 21
-        targetSdkVersion 36
     }
 
     compileOptions {
@@ -54,6 +53,10 @@ android {
     // Disable lint for now to focus on 16 KB compatibility
     lint {
         abortOnError false
+        targetSdk 36
+    }
+    testOptions {
+        targetSdk 36
     }
 
 }
